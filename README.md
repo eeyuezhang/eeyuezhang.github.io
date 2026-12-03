@@ -11,15 +11,7 @@ Use a repository named `eeyuezhang.github.io`. Place this directory's contents a
 - **Biography, research, projects, patents, teaching, service:** edit `index.html`.
 - **Publications:** edit `publications.json`. Keep the existing fields (`year`, `type`, `title`, `authors`, `venue`, `note`). Publication types are `journal` and `conference`.
 - **Portrait:** replace `assets/portrait.png` with a new image using the same name, or change the image path in `index.html`.
-- **Photo wall:** replace each `figure.photo-slot` placeholder with an image and caption. Upload images to `assets/`, add useful alt text, and use photos you have permission to publish. Example:
-
-```html
-<figure class="photo-slot has-photo">
-  <img src="assets/conference-2026.jpg" alt="Yue Zhang at a research conference" loading="lazy">
-  <figcaption>Conference name · City · Year</figcaption>
-</figure>
-```
-
+- **Gallery:** add photos to `assets/conferences/` and copy an existing `figure.conference-photo` in `index.html`. Update the image path in both `href` and `src`, the alt text, the image dimensions, and the caption.
 - **Colors:** adjust the variables at the beginning of `style.css`.
 - **Contact:** the page uses the public university email `yuezhang@stu.edu.cn`.
 
